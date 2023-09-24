@@ -1,6 +1,6 @@
 En esta guía, aprenderemos a configurar OBS Studio para utilizar el **Himnario Adventista Broadcast**.
 
-Para empezar, tomaremos el siguiente caso de ejemplo: La **Iglesia X** se está preparando para la **Semana Espiritual 2023** titulado **La Última Batalla**. Para ello ya cuentan con una escena llamada **Portada**, donde se muestra una imagen relacionada con la campaña y desean usar el **Himnario Adventista Broadcast**.
+Para empezar, tomaremos el siguiente caso de ejemplo: La **Iglesia X** se está preparando para la **Semana Espiritual 2023** titulado **La Última Batalla** y desean usar el **Himnario Adventista Broadcast**.
 
 En este caso, la **Iglesia X** ya tiene dos escenas:
 
