@@ -30,7 +30,7 @@ https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/1bdf
 
 ## Paso 2: Configurar el Servidor WebSocket
 
-Antes de continuar, sigue la guía para [Activar el servidor WebSocket de OBS Studio](https://github.com/jhormanrus/himnario-adventista-broadcast/wiki/C%C3%B3mo-configurar-OBS-Studio-para-usar-el-Himnario-Adventista-Broadcast) para conectar OBS Studio con el GUI.
+Antes de continuar, sigue la guía para [Activar el servidor WebSocket de OBS Studio](https://github.com/jhormanrus/himnario-adventista-broadcast/wiki/C%C3%B3mo-configurar-el-servidor-WebSocket-en-OBS-Studio#activar-el-servidor-websocket-en-obs-studio) para conectar OBS Studio con el GUI.
 
 ## Paso 3: Crear Fuentes
 
