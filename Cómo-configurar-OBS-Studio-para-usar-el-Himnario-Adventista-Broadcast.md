@@ -2,31 +2,31 @@
 
 En esta guía, aprenderemos a configurar OBS Studio para utilizar el **Himnario Adventista Broadcast**.
 
-Para iniciar, tomaremos el siguiente caso de ejemplo: La **Iglesia X** se está preparando para la **Semana Espiritual 2023** titulado **La Última Batalla**. Para ello cuentan ya con una escena llamada **Portada**, donde se muestra una imagen respecto a la campaña y desean usar el **Himnario Adventista Broadcast**.
+Para empezar, tomaremos el siguiente caso de ejemplo: La **Iglesia X** se está preparando para la **Semana Espiritual 2023** titulado **La Última Batalla**. Para ello ya cuentan con una escena llamada **Portada**, donde se muestra una imagen relacionada con la campaña y desean usar el **Himnario Adventista Broadcast**.
 
-En este caso, la **Iglesia X** ya cuenta con dos escenas:
+En este caso, la **Iglesia X** ya tiene dos escenas:
 
-1. **Portada** — Contiene la imagen de portada de la campaña
+1. **Portada**: Contiene la imagen de portada de la campaña.
 
 ![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/666b2c31-1ef7-4ad0-a0de-2492af23c2a4)
 
-2. **Himnario** — Contiene una imagen de fondo y es la escena donde se mostrarán las letras del himnario
+2. **Himnario**: Contiene una imagen de fondo y es la escena donde se mostrarán las letras del himnario.
 
 ![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/8ee3a737-ab3a-4a31-b409-9e9c8480c8c6)
 
 ## Paso 1: Importar el GUI
 
-Empezaremos por importar a modo de panel el GUI a OBS Studio
+Comenzaremos por importar el GUI como un panel en **OBS Studio**.
 
 1. Abre OBS Studio y haz clic en **Paneles > Paneles de Navegador Personalizados**.
 
 ![Importar GUI](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/86021c3b-6733-45ba-86e9-32b7bdc8aec8)
 
-2. En la ventana emergente, nombra el panel como **Himnario Adventista Broadcast** y utiliza la URL https://himnario-adventista-broadcast.vercel.app/. Luego, haz clic en **Cerrar**.
+2. En la ventana emergente, nombra el panel como **Himnario Adventista Broadcast** y utiliza la URL https://himnario-adventista-broadcast.vercel.app/. Luego, haz clic en el botón **Cerrar**.
 
 ![Ventana de Configuración](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/39465004-d961-4549-8cd3-e10afc584ccb)
 
-3. Una nueva ventana se abrirá; arrástrala a la ubicación deseada en OBS Studio.
+3. Se abrirá una nueva ventana; arrástrala a la ubicación deseada en OBS Studio.
 
 https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/1bdf2cfc-8927-4ea3-aa35-d5853d116256
 
@@ -36,9 +36,9 @@ Antes de continuar, sigue la guía para [Activar el servidor WebSocket de OBS St
 
 ## Paso 3: Crear Fuentes
 
-Ahora, con la ayuda de la GUI, crearemos [las 4 fuentes necesarias](https://github.com/jhormanrus/himnario-adventista-broadcast?tab=readme-ov-file#configuraci%C3%B3n-b%C3%A1sica) para el funcionamiento correcto de la GUI
+Ahora, con la ayuda del GUI, crearemos [las 4 fuentes necesarias](https://github.com/jhormanrus/himnario-adventista-broadcast?tab=readme-ov-file#configuraci%C3%B3n-b%C3%A1sica) para el correcto funcionamiento del GUI.
 
-1. Conecta la GUI con **OBS Studio** haciendo clic en el botón **Desconectado**.
+1. Conecta el GUI con **OBS Studio** haciendo clic en el botón **Desconectado**.
 
 ![Conectar GUI](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/9135ea25-5b75-4fd2-9d5b-80e75c9662de)
 ![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/3d49a9dc-cbc2-4782-8820-387c4f5d915e)
@@ -47,7 +47,7 @@ Ahora, con la ayuda de la GUI, crearemos [las 4 fuentes necesarias](https://gith
 
 ![Recursos Faltantes](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/1a7d9b96-4e13-4933-9266-e214ae77d68c)
 
-3. Haz clic en el botón **Crear Recursos** para crear los recursos faltantes. Cuando lo hagamos, notaremos que se crearon nuevas fuentes en la escena **Himnario**.
+3. Haz clic en el botón **Crear Recursos** para crear los recursos faltantes. Cuando lo hagas, notarás que se han creado nuevas fuentes en la escena **Himnario**.
 
 ![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/bb043332-4021-45f9-a182-c39afbe4a1df)
 
@@ -55,7 +55,7 @@ Ahora, con la ayuda de la GUI, crearemos [las 4 fuentes necesarias](https://gith
 
 ## Paso 4: Configurar la GUI
 
-Lo que haremos ahora es configurar la GUI, en este caso necesitamos que cuando busquemos un himno se reproduzca la música automáticamente y se cambie a la escena **Himnario**, además que los versos se auto conduzcan y cuando la música finalice entonces se cambie a la escena **Portada**.
+Lo que haremos ahora es configurar la GUI, en este caso necesitamos que, al buscar un himno, se reproduzca la música automáticamente y se cambie a la escena **Himnario**, además de que los versos se auto conduzcan y, cuando la música finalice, se cambie a la escena **Portada**.
 
 1. Abre la GUI y haz clic en el icono de la tuerca para abrir la ventana de configuración.
 
@@ -88,8 +88,8 @@ La configuración aplicada hará que la escena cambie automáticamente, se repro
 
 https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/5c4fa49e-aac2-48cf-9dd6-60331cace4e4
 
-## Paso 6: Prueba con distintos himnos
+## Paso 6: Probar con distintos himnos
 
-Finalmente, te recomendamos probar con distintos himnos para asegurarte de que la configuración quede perfecta.
+Finalmente, te recomendamos probar con distintos himnos para asegurarte de que la configuración de las fuentes quede perfecta.
 
 https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/9ec9990e-d90b-409a-8abd-22e5a2288092
