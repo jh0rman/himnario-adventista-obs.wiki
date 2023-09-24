@@ -38,8 +38,7 @@ Ahora, con la ayuda del GUI, crearemos [las 4 fuentes necesarias](https://github
 
 1. Conecta el GUI con **OBS Studio** haciendo clic en el botón **Desconectado**.
 
-![Conectar GUI](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/9135ea25-5b75-4fd2-9d5b-80e75c9662de)
-![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/3d49a9dc-cbc2-4782-8820-387c4f5d915e)
+![Animation](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/932e1d00-6382-42f5-9ea3-f910f7d84c5f)
 
 2. Si la conexión es exitosa, el botón cambiará a **Conectado**, y aparecerá una ventana en el GUI con los recursos faltantes.
 
