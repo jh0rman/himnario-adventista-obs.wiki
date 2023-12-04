@@ -1,6 +1,7 @@
 El **Himnario Adventista Broadcast** es una interfaz gráfica de usuario (GUI) que te permite interactuar con **OBS Studio** utilizando sus controles. Esta interacción es posible gracias al servidor WebSocket de **OBS Studio**.
 
-> ⚠️ Para seguir esta guía, asegúrate de tener la versión más reciente de [OBS Studio](https://obsproject.com/es/download) instalada y el [Himnario Adventista Broadcast](https://himnario-adventista-broadcast.vercel.app/) abierto.
+> [!WARNING]
+> Para seguir esta guía, asegúrate de tener la versión más reciente de [OBS Studio](https://obsproject.com/es/download) instalada y el [Himnario Adventista Broadcast](https://himnario-adventista-broadcast.vercel.app/) abierto.
 
 ## Activar el servidor WebSocket en OBS Studio
 
