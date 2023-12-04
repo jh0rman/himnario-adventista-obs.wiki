@@ -48,7 +48,8 @@ Ahora, con la ayuda del GUI, crearemos [las 4 fuentes necesarias](https://github
 
 ![image](https://github.com/jhormanrus/himnario-adventista-broadcast/assets/27701073/bb043332-4021-45f9-a182-c39afbe4a1df)
 
-> ❕ Si ves un mensaje que dice **Este nombre ya está en uso**, significa que la fuente ya existe en otra escena.
+> [!NOTE]
+> Si ves un mensaje que dice **Este nombre ya está en uso**, significa que la fuente ya existe en otra escena.
 
 ## Paso 4: Configurar la GUI
 
@@ -79,7 +80,8 @@ Para personalizar las fuentes en la escena **Himnario**, busca un himno ingresan
 
 La configuración aplicada hará que la escena cambie automáticamente, se reproduzca la música y las fuentes en la escena **Himnario** se llenen de contenido.
 
-> ❕Ten en cuenta que algunas fuentes estarán visibles y otras no debido a la función de **Autoconducir**.
+> [!IMPORTANT]
+> Ten en cuenta que algunas fuentes estarán visibles y otras no debido a la función de **Autoconducir**.
 
 ¡Ahora puedes personalizar la apariencia de las fuentes para que se vean a tu gusto! Aquí te dejo un corto video de ejemplo para que puedas guiarte.
 
